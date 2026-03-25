@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Étudiant - Supabase</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <form id="studentForm">
+            <h1>Inscription Étudiant</h1>
+            <p class="subtitle">Créez votre compte académique en quelques clics.</p>
+
+            <div class="grid-inputs">
+                <div class="form-group">
+                    <label for="firstName">Prénom</label>
+                    <input type="text" id="firstName" required placeholder="Jean">
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Nom</label>
+                    <input type="text" id="lastName" required placeholder="Dupont">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="matricule">Numéro Matricule</label>
+                <input type="text" id="matricule" required placeholder="ETU-2026-001">
+            </div>
+
+            <div class="form-group">
+                <label for="filiere">Filière</label>
+                <select id="filiere" required>
+                    <option value="" disabled selected>Choisissez votre filière</option>
+                    <option value="informatique">TWIN</option>
+                    <option value="gestion">SRIT</option>
+                    <option value="design">PREPA/ENTD</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Académique</label>
+                <input type="email" id="email" required placeholder="jean.dupont@ecole.com">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password" required placeholder="••••••••">
+                <span class="hint">8 caractères minimum</span>
+            </div>
+
+            <button type="submit" id="submitBtn">S'inscrire maintenant</button>
+        </form>
+
+        <div id="successMessage" class="hidden">
+            <div class="success-icon">✓</div>
+            <h2>Merci, <span id="studentName"></span> !</h2>
+            <p>Ton inscription a été enregistrée avec succès.</p>
+            <p class="small">Un e-mail de confirmation a été envoyé à ton adresse.</p>
+            <button onclick="location.reload()" class="btn-secondary">Nouvelle inscription</button>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
